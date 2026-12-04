@@ -1,0 +1,29 @@
+projects:
+  - name: "Example - Website maintenance"
+    description: "An example project demonstrating YAML imports."
+    tasks:
+      - title: "Review website requirements"
+        description: "Identify requirements and document priorities."
+        priority: high
+        completed: true
+
+      - title: "Create a backup"
+        description: "Back up existing files before making changes."
+        priority: critical
+        completed: false
+
+      - title: "Update website content"
+        description: "Review and update outdated content."
+        priority: medium
+        completed: false
+
+      - title: "Review visual improvements"
+        priority: low
+        completed: false
+
+      - title: "Write maintenance notes"
+        priority: lowest
+        completed: false
+
+      - title: "Review outstanding tasks"
+        completed: false

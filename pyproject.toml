@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leantime-cli"
+version = "0.1.0"
+description = "A command-line interface and YAML importer for Leantime."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+
+authors = [
+    { name = "MortFaber" }
+]
+
+dependencies = [
+    "requests==2.34.2",
+    "PyYAML==6.0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/mortfaber/leantime-cli"
+Repository = "https://github.com/mortfaber/leantime-cli"
+Documentation = "https://github.com/mortfaber/leantime-cli/blob/main/docs/installation.md"
+Issues = "https://github.com/mortfaber/leantime-cli/issues"
+Changelog = "https://github.com/mortfaber/leantime-cli/blob/main/CHANGELOG.md"
+
+[project.scripts]
+lean = "leantime_cli.cli:main"
+lean-import = "leantime_cli.importer:main"
+
+[tool.setuptools]
+packages = ["leantime_cli"]
